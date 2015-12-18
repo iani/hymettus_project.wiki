@@ -18,4 +18,4 @@ Server.default.stopRecording;
 
 The file where the recording goes is found in: 
 
-
+thisProcess.platform.recordingsDir;
